@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+}
+
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+    padding: 40px;
+    background: linear-gradient(to right, #6ec6d9, #9ed6e3);
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1a3c8b;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #1a3c8b;
+    font-size: 14px;
+}
+
+hr {
+    margin: 20px 0;
+    border: 0.5px solid #1a3c8b;
+}
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.left h1 {
+    font-size: 48px;
+    color: #1a3c8b;
+    margin-bottom: 20px;
+}
+
+.form input[type="text"] {
+    padding: 12px;
+    width: 250px;
+    border: none;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.form label {
+    font-size: 12px;
+}
+
+.form a {
+    color: #1a3c8b;
+    text-decoration: none;
+}
+
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #1a3c8b;
+    color: white;
+    cursor: pointer;
+}
+
+.buttons a {
+    margin-left: 15px;
+    color: #1a3c8b;
+}
+
+
+.right img {
+    width: 300px;
+}
+
+
+@media(max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .right img {
+        margin-top: 20px;
+    }
+}
